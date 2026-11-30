@@ -1,12 +1,36 @@
 # ⚡ Sovereign Executive Protocols
 
 > **The Open-Source Operating System for Neurodivergent High Performance, 3-Speed Habit Architecture, and Biometric Telemetry.**  
-> *Engineered for engineers, founders, and knowledge workers who refuse to let task paralysis, cheap dopamine, or autonomic burnout run their lives.*
+> *Engineered by Peter K., B.Pharm for engineers, founders, clinicians, and knowledge workers who refuse to let task paralysis, cheap dopamine, or autonomic burnout run their lives.*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![PharmoFlow Clinical Library](https://img.shields.io/badge/PharmoFlow-Clinical%20Library-0f766e)](https://pharmoflow.com)
+[![Spotify Podcast](https://img.shields.io/badge/Spotify-80%20Episodes-1DB954)](https://open.spotify.com/show/0OoNUZraJds8beOzzSsLC5)
 [![Live Interactive Web Apps](https://img.shields.io/badge/Live%20Web%20Apps-Vercel-success)](https://tbpoyl.vercel.app/)
 [![Free Diagnostics](https://img.shields.io/badge/Interactive%20Tools-5%20Calculators-orange)](https://tbpoyl.vercel.app/tools/)
 [![Guided Coaching Studio](https://img.shields.io/badge/Coaching%20Studio-3--Speed%20Dial-purple)](https://tbpoyl.vercel.app/coach.html)
+
+---
+
+## 🩺 PharmoFlow Clinical & Systems Library (Evidence Briefings)
+
+Peer-reviewed clinical pharmacology, AI systems architecture, and behavioral protocols published on **[PharmoFlow (pharmoflow.com)](https://pharmoflow.com)**:
+
+- **[AI 2.0 Investment Strategy (2026): Multi-Agent Architecture vs. Legacy Quant](https://pharmoflow.com/posts/money_ai_driven_investment_strategies)** — Separating LLM macro synthesis from deterministic volatility-parity sizing & circuit breakers.
+- **[Chronos Code: Hacking Your Circadian Rhythm for Peak Cognitive Performance & Longevity](https://pharmoflow.com/posts/discipline_circadian_rhythm_cognitive_peak)** — Morning daylight timing, 90-minute caffeine delay, ultradian deep work, and glymphatic clearance.
+- **[How to Integrate Rostering with Australian Payroll to Automate ATO STP Phase 2 (2026)](https://pharmoflow.com/posts/money_australian_small_business_ai_payroll_automation)** — Deterministic shift normalization, Fair Work penalty tiers, and automated ATO STP Phase 2 reporting.
+- **[Perimenopause Brain Fog vs. Non-Anemic Low Ferritin: A Clinical Guide to SWAN Data & Fatigue RCTs](https://pharmoflow.com/posts/life_perimenopause_brain_fog_ferritin_swan_clinical_guide)** — Evidence-based clinical differentiation at `ferritin <= 50 µg/L`.
+- **[The Science Behind 'Let Them': Why Boundaries Need ACT & Implementation Intentions](https://pharmoflow.com/posts/life_let_them_theory_act_boundaries_evidence)** — Pairing radical acceptance with committed values-driven boundary scripts.
+
+---
+
+## 🎙️ PharmoFlow Audio Briefings (80 Studio Episodes)
+
+Co-hosted 2-speaker analytical dialogues with clinical pharmacist **Peter K., B.Pharm** and strategist **Sarah**:
+
+- **[Stream All 80 Episodes & 1080p Studio Videos →](https://pharmoflow.com/listen)**
+- **[Subscribe on Spotify →](https://open.spotify.com/show/0OoNUZraJds8beOzzSsLC5)**
+- **[Podcast RSS Feed (`podcast.xml`) →](https://pharmoflow.com/podcast.xml)**
 
 ---
 
@@ -77,22 +101,23 @@ When life or business collapses, do not try to solve 40 problems at once:
 
 ---
 
-## 📚 Official Workbooks & 9-Book Executive Vault
+## 📚 Official Workbooks, Women's Resilience Vault & 9-Book Executive Vault
 
-Each protocol is backed by an in-depth reference manual, printable PDF templates, reflowable EPUB 3.0 editions, and direct integration with our **Interactive Coaching Studio**.
+Explore all 23 interactive editions at the **[PharmoFlow Store](https://pharmoflow.com/store)** or standalone **[TBPOYL Storefront](https://tbpoyl.vercel.app/)**. Each protocol is backed by printable PDF templates, reflowable EPUB 3.0 editions, and direct integration with our **Interactive Coaching Studio**.
 
-| Flagship Edition | Format & Deliverables | Price | Instant Direct Checkout |
+| Flagship Edition | Format & Deliverables | Price | Store & Instant Direct Checkout |
 | :--- | :--- | :--- | :--- |
-| **👑 The Sovereign Mind: 9-Book Executive Mastery Vault** | Complete 9-Volume Collection (All EPUBs + Printable PDFs + Full Studio Unlock) | **\$14.99** *(Regular \$69.00)* | [⚡ Buy Master Vault (\$14.99) →](https://buy.stripe.com/aFa7sE5xG4aWfqJ8UP0Ny3k) |
-| **📘 The 90-Day Habit System** | 90-Day Tracker, If-Then Flowcharts & Never Zero Twice Architecture | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/28E14g9NWbDo1zT5ID0Ny3l) |
-| **⚡ The ADHD Daily Executive Function Planner** | Task Paralysis Journal, Dopamine Menus & 3-Speed Time Blocking | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/7sY8wI4tC36S6Udc710Ny3q) |
-| **🏛️ Cognitive Citadel: Sovereign Architect of Mind** | Attention Economy Defense, Deep Work Fortification & Antifragile Thought | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/dRm6oAe4c7n84M5ef90Ny3m) |
-| **🩸 The Longevity Protocol** | CGM Food Sequencing, Glucose Spike Blunting & Metabolic Healthspan Log | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/bJebIU5xGfTE7Yh4Ez0Ny3n) |
-| **⌚ The Hybrid Performance Log** | WHOOP, Oura & Garmin HRV Strain vs. Recovery Daily Calibration Companion | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/9B66oAe4c9vgdiBdb50Ny3o) |
-| **🌊 The Vagus Nerve Stimulation Log** | Pulsetto, Truvaga & Nurosym Companion with 4s/8s Breathwork Matrix | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/8x24gs4tCgXI2DX7QL0Ny3p) |
-| **📱 The Dopamine Reset Protocol** | 30-Day Guided Neural Detox, Screen Habit Breaker & Focus Restoration | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/dRmfZaaS04aW1zT0oj0Ny3r) |
-| **🛡️ The Stoic Resilience Logbook** | Daily Exercises in Emotional Control, Dichotomy of Control & Obstacle Mastery | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/4gM00c0dmgXIfqJ9YT0Ny3s) |
-| **🔄 MCJP Restart: 28 Days to Stable** | Tough-Love Battlefield Triage for Overcoming Burnout & Rebuilding Momentum | **\$2.99** | [⚡ Buy Workbook (\$2.99) →](https://buy.stripe.com/cNieV62lu0YK7Yhb2X0Ny3t) |
+| **👑 The Sovereign Mind: 9-Book Executive Mastery Vault** | Complete 9-Volume Collection (All EPUBs + Printable PDFs + Full Studio Unlock) | **\$14.99** *(Regular \$69.00)* | [Browse](https://pharmoflow.com/store/sovereign-mind-vault) · [⚡ Buy Master Vault (\$14.99) →](https://buy.stripe.com/aFa7sE5xG4aWfqJ8UP0Ny3k) |
+| **🌸 Women's Whole-Life Resilience Vault** | 4-Book Evidence Bundle: Boundaries, Ferritin & Perimenopause, Attachment & Self-Compassion | **\$9.99** | [Explore Women's Vault (\$9.99) →](https://pharmoflow.com/store/womens-resilience-vault) |
+| **📘 The 90-Day Habit System** | 90-Day Tracker, If-Then Flowcharts & Never Zero Twice Architecture | **\$2.99** | [Browse](https://pharmoflow.com/store/habit-system-90-days) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/28E14g9NWbDo1zT5ID0Ny3l) |
+| **⚡ The ADHD Daily Executive Function Planner** | Task Paralysis Journal, Dopamine Menus & 3-Speed Time Blocking | **\$2.99** | [Browse](https://pharmoflow.com/store/adhd-executive-planner) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/7sY8wI4tC36S6Udc710Ny3q) |
+| **🏛️ Cognitive Citadel: Sovereign Architect of Mind** | Attention Economy Defense, Deep Work Fortification & Antifragile Thought | **\$2.99** | [Browse](https://pharmoflow.com/store/cognitive-citadel) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/dRm6oAe4c7n84M5ef90Ny3m) |
+| **🩸 The Longevity Protocol** | CGM Food Sequencing, Glucose Spike Blunting & Metabolic Healthspan Log | **\$2.99** | [Browse](https://pharmoflow.com/store/longevity-protocol) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/bJebIU5xGfTE7Yh4Ez0Ny3n) |
+| **⌚ The Hybrid Performance Log** | WHOOP, Oura & Garmin HRV Strain vs. Recovery Daily Calibration Companion | **\$2.99** | [Browse](https://pharmoflow.com/store/hybrid-performance-log) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/9B66oAe4c9vgdiBdb50Ny3o) |
+| **🌊 The Vagus Nerve Stimulation Log** | Pulsetto, Truvaga & Nurosym Companion with 4s/8s Breathwork Matrix | **\$2.99** | [Browse](https://pharmoflow.com/store/vagus-nerve-log) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/8x24gs4tCgXI2DX7QL0Ny3p) |
+| **📱 The Dopamine Reset Protocol** | 30-Day Guided Neural Detox, Screen Habit Breaker & Focus Restoration | **\$2.99** | [Browse](https://pharmoflow.com/store/dopamine-reset-protocol) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/dRmfZaaS04aW1zT0oj0Ny3r) |
+| **🛡️ The Stoic Resilience Logbook** | Daily Exercises in Emotional Control, Dichotomy of Control & Obstacle Mastery | **\$2.99** | [Browse](https://pharmoflow.com/store/stoic-resilience-logbook) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/4gM00c0dmgXIfqJ9YT0Ny3s) |
+| **🔄 MCJP Restart: 28 Days to Stable** | Tough-Love Battlefield Triage for Overcoming Burnout & Rebuilding Momentum | **\$2.99** | [Browse](https://pharmoflow.com/store/mcjp-restart-28-days) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/cNieV62lu0YK7Yhb2X0Ny3t) |
 
 *All purchases are processed securely via Stripe with instant digital access and automatic receipt generation.*
 
@@ -100,8 +125,8 @@ Each protocol is backed by an in-depth reference manual, printable PDF templates
 
 ## 💻 Tech Stack & Deployment
 
-* **Frontend:** Static, zero-dependency, ultra-fast client-side HTML5 / ES Modules / Web Audio API
-* **Hosting:** Vercel Global Edge Network (`https://tbpoyl.vercel.app/`)
+* **Frontend:** Next.js App Router (`pharmoflow.com`) + Zero-Dependency Client HTML5 Coaching Studio (`tbpoyl.vercel.app`)
+* **Hosting:** Vercel Global Edge Network (`https://pharmoflow.com/` & `https://tbpoyl.vercel.app/`)
 * **Payments:** Stripe Payment Links & Checkout Sessions (PCI-DSS Level 1 Encrypted)
 * **Lead Ingestion:** Firebase Firestore Admin SDK & Serverless Next.js API Routes
 
