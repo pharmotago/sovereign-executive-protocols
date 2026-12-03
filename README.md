@@ -1,137 +1,73 @@
 # ⚡ Sovereign Executive Protocols
 
-> **The Open-Source Operating System for Neurodivergent High Performance, 3-Speed Habit Architecture, and Biometric Telemetry.**  
-> *Engineered by Peter K., B.Pharm for engineers, founders, clinicians, and knowledge workers who refuse to let task paralysis, cheap dopamine, or autonomic burnout run their lives.*
+> **The Open-Source Operating System for Clinical Longevity, Neurodivergent Execution, 3-Speed Habit Architecture, and Deterministic AI Workflows.**  
+> *Engineered by Peter K., B.Pharm (University of Otago; NSW Registered Clinical Pharmacist & Systems Architect).*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![PharmoFlow Clinical Library](https://img.shields.io/badge/PharmoFlow-Clinical%20Library-0f766e)](https://pharmoflow.com)
-[![Spotify Podcast](https://img.shields.io/badge/Spotify-80%20Episodes-1DB954)](https://open.spotify.com/show/0OoNUZraJds8beOzzSsLC5)
-[![Live Interactive Web Apps](https://img.shields.io/badge/Live%20Web%20Apps-Vercel-success)](https://tbpoyl.vercel.app/)
-[![Free Diagnostics](https://img.shields.io/badge/Interactive%20Tools-5%20Calculators-orange)](https://tbpoyl.vercel.app/tools/)
-[![Guided Coaching Studio](https://img.shields.io/badge/Coaching%20Studio-3--Speed%20Dial-purple)](https://tbpoyl.vercel.app/coach.html)
+[![Free Diagnostic Calculators](https://img.shields.io/badge/PharmoFlow%20Tools-6%20Free%20Calculators-10b981)](https://pharmoflow.com/tools)
+[![Spotify Podcast](https://img.shields.io/badge/Spotify-Audio%20Briefings-1DB954)](https://open.spotify.com/show/0OoNUZraJds8beOzzSsLC5)
+[![Live Interactive Web Apps](https://img.shields.io/badge/Coaching%20Studio-3--Speed%20Dial-purple)](https://pharmoflow.com/coach)
 
 ---
 
-## 🩺 PharmoFlow Clinical & Systems Library (Evidence Briefings)
+## 🧮 Free Browser-Native Clinical & AI Calculators ($0 · Zero Login)
 
-Peer-reviewed clinical pharmacology, AI systems architecture, and behavioral protocols published on **[PharmoFlow (pharmoflow.com)](https://pharmoflow.com)**:
+All 6 diagnostic calculators run **100% client-side** on **[PharmoFlow Tools](https://pharmoflow.com/tools)** with zero tracking and instant **Floor (5m) / Target (15m) / Stretch (30m)** action plans:
 
-- **[AI 2.0 Investment Strategy (2026): Multi-Agent Architecture vs. Legacy Quant](https://pharmoflow.com/posts/money_ai_driven_investment_strategies)** — Separating LLM macro synthesis from deterministic volatility-parity sizing & circuit breakers.
-- **[Chronos Code: Hacking Your Circadian Rhythm for Peak Cognitive Performance & Longevity](https://pharmoflow.com/posts/discipline_circadian_rhythm_cognitive_peak)** — Morning daylight timing, 90-minute caffeine delay, ultradian deep work, and glymphatic clearance.
-- **[How to Integrate Rostering with Australian Payroll to Automate ATO STP Phase 2 (2026)](https://pharmoflow.com/posts/money_australian_small_business_ai_payroll_automation)** — Deterministic shift normalization, Fair Work penalty tiers, and automated ATO STP Phase 2 reporting.
-- **[Perimenopause Brain Fog vs. Non-Anemic Low Ferritin: A Clinical Guide to SWAN Data & Fatigue RCTs](https://pharmoflow.com/posts/life_perimenopause_brain_fog_ferritin_swan_clinical_guide)** — Evidence-based clinical differentiation at `ferritin <= 50 µg/L`.
-- **[The Science Behind 'Let Them': Why Boundaries Need ACT & Implementation Intentions](https://pharmoflow.com/posts/life_let_them_theory_act_boundaries_evidence)** — Pairing radical acceptance with committed values-driven boundary scripts.
-
----
-
-## 🎙️ PharmoFlow Audio Briefings (80 Studio Episodes)
-
-Co-hosted 2-speaker analytical dialogues with clinical pharmacist **Peter K., B.Pharm** and strategist **Sarah**:
-
-- **[Stream All 80 Episodes & 1080p Studio Videos →](https://pharmoflow.com/listen)**
-- **[Subscribe on Spotify →](https://open.spotify.com/show/0OoNUZraJds8beOzzSsLC5)**
-- **[Podcast RSS Feed (`podcast.xml`) →](https://pharmoflow.com/podcast.xml)**
-
----
-
-## 🧭 Live Interactive Web Tools (Zero-Friction, Browser-Native)
-
-All interactive tools run **100% client-side** in your browser. Zero tracking, zero login wall, instant personalized prescription outputs.
-
-| Interactive Tool | Description | Live Browser Link |
+| Free Calculator | Primary Problem Solved | Direct Launch Link |
 | :--- | :--- | :--- |
-| **⚡ ADHD Task Paralysis Diagnostic** | Pinpoint task initiation friction, time blindness, and dopamine depletion. Generates a custom 2-minute Dopamine Ignition Menu. | [Launch ADHD Diagnostic →](https://tbpoyl.vercel.app/tools/adhd-focus-diagnostic.html) |
-| **🧠 Executive Burnout & ANS Overload** | Audit waking cortisol, Zeigarnik open-loop fatigue, and sensory clutter. Returns a 5-minute Floor Mode recovery plan. | [Launch Burnout Calculator →](https://tbpoyl.vercel.app/tools/burnout-score-calculator.html) |
-| **🔥 3-Speed Habit Survival Probability** | Test your 90-day consistency odds and generate customized Floor (5m), Target (15m), and Stretch (30m) habit blueprints. | [Launch Habit Calculator →](https://tbpoyl.vercel.app/tools/habit-consistency-calculator.html) |
-| **⌚ Wearable Biometrics ROI Audit** | Own a WHOOP, Oura Ring, Garmin, CGM (Dexcom/Libre), or Pulsetto VNS? Calculate your Behavioral Calibration Score. | [Launch Biometrics Audit →](https://tbpoyl.vercel.app/tools/wearable-biometrics-audit.html) |
-| **🎧 Interactive Coaching Studio V3.2** | Guided 3-speed execution environment featuring built-in 10Hz Alpha brown noise, 40Hz Gamma focus synth, and voice coach. | [Open Coaching Studio →](https://tbpoyl.vercel.app/coach.html) |
+| **🩺 Low-Ferritin vs. Perimenopause Fatigue Triage** | Separates non-anemic iron depletion (`ferritin <= 50 µg/L`) from SWAN perimenopause transitions | [Launch Ferritin Triage →](https://pharmoflow.com/tools/ferritin-fatigue-triage) |
+| **☀️ 24-Hour Circadian Light & Caffeine Calculator** | Generates personalized sunlight, 90m caffeine delay, deep-work & NSDR windows from wake time | [Launch Circadian Calculator →](https://pharmoflow.com/tools/circadian-peak-calculator) |
+| **🧠 Executive Burnout & Nervous System Load (0–100)** | Audits waking cortisol, Zeigarnik dread tasks, clutter & afternoon exhaustion | [Launch Burnout Calculator →](https://pharmoflow.com/tools/burnout-nervous-system-audit) |
+| **⚡ ADHD Task Initiation & Dopamine Diagnostic** | Identifies blank-page initiation paralysis & builds a 2-minute Dopamine Ignition Menu | [Launch ADHD Diagnostic →](https://pharmoflow.com/tools/adhd-paralysis-diagnostic) |
+| **⌚ Wearable HRV & CGM Recovery Gear Calibrator** | Translates WHOOP, Oura, Garmin & Dexcom metrics into training & cognitive gears | [Launch Biometrics Calibrator →](https://pharmoflow.com/tools/wearable-hrv-calibrator) |
+| **🤖 Solopreneur & Australian SME AI ROI Calculator** | Quantifies yearly hours recovered by separating semantic AI synthesis from deterministic code | [Launch AI ROI Calculator →](https://pharmoflow.com/tools/ai-leverage-roi-calculator) |
 
 ---
 
-## 🛠️ The 9 Sovereign Core Protocols
+## 🩺 Open-Source Protocol Library (`protocols/`)
 
-### 1. The 3-Speed Habit Dial (Defeating All-or-Nothing Perfectionism)
-Binary habit tracking ("60-minute workout or I failed") always shatters on chaotic, sick, or travel days. The **3-Speed Habit Dial** introduces dynamic gears to preserve 100% identity momentum:
+MIT-licensed implementation references matching our peer-reviewed deep dives on **[pharmoflow.com](https://pharmoflow.com)**:
 
-* **🌱 Floor Gear (2–5 Minutes):** The non-negotiable minimum viable action. Done even with a fever or at 11:30 PM. (e.g., 2 pushups, 1 sentence written, 120 seconds of breathwork).
-* **⚡ Target Gear (15–20 Minutes):** Standard operating tempo for 80% of normal productive days.
-* **🚀 Stretch Gear (30–60 Minutes):** Peak flow state execution reserved for high-recovery, low-friction days.
+### Clinical, Habit & Leadership Protocols
+- **[Circadian Light & Caffeine Schedule (`circadian_light_caffeine_schedule.md`)](protocols/circadian_light_caffeine_schedule.md)** — Anchoring the SCN, 90-minute adenosine clearance, and overnight glymphatic recovery · [Full Article →](https://pharmoflow.com/posts/discipline_circadian_rhythm_cognitive_peak)
+- **[Non-Anemic Ferritin Fatigue Triage (`non_anemic_ferritin_fatigue_triage.md`)](protocols/non_anemic_ferritin_fatigue_triage.md)** — Understanding `ferritin <= 50 µg/L` RCT data, SWAN perimenopause neurocognition, and the 6-marker GP lab list · [Full Article →](https://pharmoflow.com/posts/life_perimenopause_brain_fog_ferritin_swan_clinical_guide)
+- **[ACT Values & If-Then Boundaries (`act_implementation_intentions_boundaries.md`)](protocols/act_implementation_intentions_boundaries.md)** — Combining Acceptance & Commitment Therapy with Gollwitzer implementation intentions (`d = 0.65`) · [Full Article →](https://pharmoflow.com/posts/life_let_them_theory_act_boundaries_evidence)
+- **[3-Speed Habit Dial (`3_speed_habit_matrix.md`)](protocols/3_speed_habit_matrix.md)** — Defeating all-or-nothing perfectionism with Floor (5m), Target (15m), and Stretch (30m) gears
+- **[ADHD Dopamine Ignition Menu (`adhd_dopamine_menu.md`)](protocols/adhd_dopamine_menu.md)** — Low-friction task starts and 10Hz Alpha soundscapes
+- **[CGM Glucose Blunting (`cgm_glucose_blunting.md`)](protocols/cgm_glucose_blunting.md)** — Fiber-first sequencing and 10-minute soleus walks
+- **[Vagus Nerve 4s/8s Brake (`vagus_nerve_respiratory_brake.md`)](protocols/vagus_nerve_respiratory_brake.md)** — Somatic parasympathetic recovery cadence
+- **[Wearable Recovery Calibration (`wearable_recovery_calibration.md`)](protocols/wearable_recovery_calibration.md)** — Converting HRV/RHR into sustainable load
 
-### 2. The Never-Zero-Twice Rule
-Missing one day is an inevitable biological variance of life. Missing two consecutive days is the birth of a new neurological rut. If life derails your Target Gear today, tomorrow you execute **Floor Gear** before breakfast—no questions asked.
-
-### 3. The ADHD 2-Minute Starter Gateway & Dopamine Ignition Menu
-Standard task lists require high executive function just to decipher. When blank-page task paralysis strikes:
-1. **Shrink the physical entry point:** "Open the code editor and write one comment line."
-2. **Anchor to an existing neural pathway:** Trigger the task immediately after pouring morning coffee.
-3. **Use acoustic neural entrainment:** 10Hz Alpha / Filtered Brown Noise to silence default-mode network chatter.
-
-### 4. Sensory Friction Engineering (30-Day Grayscale Dopamine Fast)
-Willpower is an exhaustible metabolic resource. High-frequency algorithms exploit human visual novelty:
-* **Turn your display to Grayscale:** Removes hyper-stimulating candy colors and notification badges, reducing compulsive pickups by up to 38%.
-* **The 3-Step Physical Barrier:** Keep phones in a separate room during deep execution blocks.
-
-### 5. Vagus Nerve Stimulation & The 4s / 8s Somatic Down-Regulation
-Pairing cervical or auricular VNS (Pulsetto, Truvaga, Nurosym) with an extended exhalation cadence doubles heart rate variability (HRV) recovery:
-* **Inhale 4 Seconds (Nasal Diaphragmatic)** → Sympathetic calibration.
-* **Exhale 8 Seconds (Slow Pursed-Lip)** → Vagal brake engagement, signaling immediate biological safety to the brainstem.
-
-### 6. Continuous Glucose Monitoring (CGM) & Fiber-First Sequencing
-Flatten postprandial glucose excursions by up to 40% using behavioral meal architecture:
-1. **Fiber Cushion:** Leafy greens and insoluble fiber first.
-2. **Protein & Healthy Fats:** Second course to slow gastric emptying.
-3. **Complex Starches & Sugars:** Last course.
-4. **10-Minute Soleus Muscle Walk:** Clears circulating blood glucose via insulin-independent GLUT4 translocation.
-
-### 7. Wearable HRV Strain vs. Recovery Calibration
-Hardware telemetry without behavioral action is meaningless:
-* **Green Recovery (High HRV):** Schedule heavy central nervous system loads, high-stakes negotiations, or PR workouts.
-* **Yellow Recovery (Baseline):** Execute standard Target Gear deep work blocks.
-* **Red Recovery (Suppressed HRV):** Downshift immediately to Floor Gear. Cancel optional drain meetings. Prioritize early sleep runway.
-
-### 8. Operational Stoicism: The Morning Premeditatio Malorum
-Ancient mental models applied to modern high-pressure environments:
-* **Dichotomy of Control Triage:** Separate every morning challenge into *What is external/uncontrollable* vs. *My sovereign response*.
-* **Obstacle Rehearsal:** Visualize the top 2 likely interruptions today so they meet a pre-conditioned, calm nervous system.
-
-### 9. The 28-Day Burnout Stabilization Triage
-When life or business collapses, do not try to solve 40 problems at once:
-* **Reclaim One 3-Foot Surface:** Clear only your primary desk or nightstand.
-* **The 5-Minute Dread Task:** Open the single avoided email or invoice for 300 seconds. The monster shrinks once observed.
+### Deterministic AI & Australian SME Systems
+- **[Multi-Agent AI 2.0 Portfolio Guardrails (`multi_agent_ai_portfolio_guardrails.md`)](protocols/multi_agent_ai_portfolio_guardrails.md)** — Separating probabilistic LLM macro synthesis from deterministic volatility-parity risk sizing · [Full Article →](https://pharmoflow.com/posts/money_ai_driven_investment_strategies)
+- **[Australian SME STP Phase 2 & Roster Automation (`australian_sme_stp_phase2_roster_automation.md`)](protocols/australian_sme_stp_phase2_roster_automation.md)** — Deterministic Fair Work shift normalization, penalty multipliers & ATO compliance · [Full Article →](https://pharmoflow.com/posts/money_australian_small_business_ai_payroll_automation)
 
 ---
 
-## 📚 Official Workbooks, Women's Resilience Vault & 9-Book Executive Vault
+## 📡 Open Syndication, Feeds & Machine-Readable Catalogs
 
-Explore all 23 interactive editions at the **[PharmoFlow Store](https://pharmoflow.com/store)** or standalone **[TBPOYL Storefront](https://tbpoyl.vercel.app/)**. Each protocol is backed by printable PDF templates, reflowable EPUB 3.0 editions, and direct integration with our **Interactive Coaching Studio**.
+- **Blog RSS Feed (Full HTML + WebSub):** `https://pharmoflow.com/rss.xml`
+- **Podcast RSS Feed (80+ Episodes · Spotify / Apple / Podcast 2.0):** `https://pharmoflow.com/podcast.xml`
+- **Google Merchant Product Feed:** `https://pharmoflow.com/google-shopping-feed.xml`
+- **LLM Discovery Indexes:** `https://pharmoflow.com/llms.txt` · `https://pharmoflow.com/llms-full.txt`
+- **Interactive Browser Coach (Free Day 1):** `https://pharmoflow.com/coach`
 
-| Flagship Edition | Format & Deliverables | Price | Store & Instant Direct Checkout |
+---
+
+## 📚 Complete Workbooks & Executive Vaults (23 Printable Editions)
+
+Browse all 23 printable PDF/EPUB workbooks on the **[PharmoFlow Store](https://pharmoflow.com/store)** or standalone **[TBPOYL Storefront](https://tbpoyl.vercel.app/)**:
+
+| Flagship Edition | Deliverables | Price | Store & Instant Access |
 | :--- | :--- | :--- | :--- |
-| **👑 The Sovereign Mind: 9-Book Executive Mastery Vault** | Complete 9-Volume Collection (All EPUBs + Printable PDFs + Full Studio Unlock) | **\$14.99** *(Regular \$69.00)* | [Browse](https://pharmoflow.com/store/sovereign-mind-vault) · [⚡ Buy Master Vault (\$14.99) →](https://buy.stripe.com/aFa7sE5xG4aWfqJ8UP0Ny3k) |
-| **🌸 Women's Whole-Life Resilience Vault** | 4-Book Evidence Bundle: Boundaries, Ferritin & Perimenopause, Attachment & Self-Compassion | **\$9.99** | [Explore Women's Vault (\$9.99) →](https://pharmoflow.com/store/womens-resilience-vault) |
-| **📘 The 90-Day Habit System** | 90-Day Tracker, If-Then Flowcharts & Never Zero Twice Architecture | **\$2.99** | [Browse](https://pharmoflow.com/store/habit-system-90-days) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/28E14g9NWbDo1zT5ID0Ny3l) |
-| **⚡ The ADHD Daily Executive Function Planner** | Task Paralysis Journal, Dopamine Menus & 3-Speed Time Blocking | **\$2.99** | [Browse](https://pharmoflow.com/store/adhd-executive-planner) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/7sY8wI4tC36S6Udc710Ny3q) |
-| **🏛️ Cognitive Citadel: Sovereign Architect of Mind** | Attention Economy Defense, Deep Work Fortification & Antifragile Thought | **\$2.99** | [Browse](https://pharmoflow.com/store/cognitive-citadel) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/dRm6oAe4c7n84M5ef90Ny3m) |
-| **🩸 The Longevity Protocol** | CGM Food Sequencing, Glucose Spike Blunting & Metabolic Healthspan Log | **\$2.99** | [Browse](https://pharmoflow.com/store/longevity-protocol) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/bJebIU5xGfTE7Yh4Ez0Ny3n) |
-| **⌚ The Hybrid Performance Log** | WHOOP, Oura & Garmin HRV Strain vs. Recovery Daily Calibration Companion | **\$2.99** | [Browse](https://pharmoflow.com/store/hybrid-performance-log) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/9B66oAe4c9vgdiBdb50Ny3o) |
-| **🌊 The Vagus Nerve Stimulation Log** | Pulsetto, Truvaga & Nurosym Companion with 4s/8s Breathwork Matrix | **\$2.99** | [Browse](https://pharmoflow.com/store/vagus-nerve-log) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/8x24gs4tCgXI2DX7QL0Ny3p) |
-| **📱 The Dopamine Reset Protocol** | 30-Day Guided Neural Detox, Screen Habit Breaker & Focus Restoration | **\$2.99** | [Browse](https://pharmoflow.com/store/dopamine-reset-protocol) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/dRmfZaaS04aW1zT0oj0Ny3r) |
-| **🛡️ The Stoic Resilience Logbook** | Daily Exercises in Emotional Control, Dichotomy of Control & Obstacle Mastery | **\$2.99** | [Browse](https://pharmoflow.com/store/stoic-resilience-logbook) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/4gM00c0dmgXIfqJ9YT0Ny3s) |
-| **🔄 MCJP Restart: 28 Days to Stable** | Tough-Love Battlefield Triage for Overcoming Burnout & Rebuilding Momentum | **\$2.99** | [Browse](https://pharmoflow.com/store/mcjp-restart-28-days) · [⚡ Buy (\$2.99) →](https://buy.stripe.com/cNieV62lu0YK7Yhb2X0Ny3t) |
+| **👑 Sovereign Mind: 9-Book Executive Vault** | 669 pages (9 PDFs + 9 EPUBs + Lifetime Studio) | **\$14.99** | [Inspect Store](https://pharmoflow.com/store/sovereign-mind-vault) · [Buy Now →](https://buy.stripe.com/aFa7sE5xG4aWfqJ8UP0Ny3k) |
+| **🌸 Women's Whole-Life Resilience Vault** | 180 pages (4 Evidence Workbooks + Studio) | **\$9.99** | [Inspect Store](https://pharmoflow.com/store/womens-resilience-vault) |
+| **📘 The 90-Day Habit System** | 111 pages · PDF + EPUB + 3-Speed Coach | **\$2.99** | [Inspect](https://pharmoflow.com/store/habit-system-90-days) · [Buy ($2.99) →](https://buy.stripe.com/28E14g9NWbDo1zT5ID0Ny3l) |
+| **🩸 Female Physiology & Ferritin Protocol** | 45 pages · PDF + EPUB + GP Checklist | **\$2.99** | [Inspect](https://pharmoflow.com/store/female-physiology-ferritin-protocol) · [Buy ($2.99) →](https://buy.stripe.com/aFa4gs3py7n8batc710Ny3F) |
+| **🛡️ Let Them & Fierce Boundaries** | 45 pages · ACT & If-Then Scripts | **\$2.99** | [Inspect](https://pharmoflow.com/store/let-them-fierce-boundaries) · [Buy ($2.99) →](https://buy.stripe.com/eVqbIU0dm22O2DX7QL0Ny3E) |
+| **⚡ ADHD Daily Executive Planner** | 108 pages · Dopamine Menus & Micro-Starts | **\$2.99** | [Inspect](https://pharmoflow.com/store/adhd-executive-planner) · [Buy ($2.99) →](https://buy.stripe.com/7sY8wI4tC36S6Udc710Ny3q) |
+| **🤖 Zero-Code Automation Playbook** | Solopreneur Deterministic Workflow Stack | **\$2.99** | [Inspect](https://pharmoflow.com/store/zero-code-automation-playbook) · [Buy ($2.99) →](https://buy.stripe.com/bJefZae4cePA4M5b2X0Ny3u) |
 
-*All purchases are processed securely via Stripe with instant digital access and automatic receipt generation.*
-
----
-
-## 💻 Tech Stack & Deployment
-
-* **Frontend:** Next.js App Router (`pharmoflow.com`) + Zero-Dependency Client HTML5 Coaching Studio (`tbpoyl.vercel.app`)
-* **Hosting:** Vercel Global Edge Network (`https://pharmoflow.com/` & `https://tbpoyl.vercel.app/`)
-* **Payments:** Stripe Payment Links & Checkout Sessions (PCI-DSS Level 1 Encrypted)
-* **Lead Ingestion:** Firebase Firestore Admin SDK & Serverless Next.js API Routes
-
----
-
-## 📄 License & Open-Source Use
-
-The core protocols, diagnostic logic, and frameworks documented in this repository are open-sourced under the **MIT License**. You are free to fork, adopt, and integrate these mental models into your personal workflows and open-source projects.
+*All protocols in this repository are released under the **MIT License** for open educational adoption.*
